@@ -1,0 +1,1 @@
+Información sobre el proceso de integración y de ensamble de cada componente
