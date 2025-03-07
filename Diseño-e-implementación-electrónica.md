@@ -1,4 +1,3 @@
-## Simulaciones
 
 ## Imágenes de los diseños sobre las tecnologías a usar
 
@@ -6,7 +5,11 @@
 
 ### Diseño esquemático del circuito en PDF y en PNG
 
+
+
 ### Diseño del PCB layout
+
+
 
 ### Imagen PNG en 3D del diseño final de la PCB
 
