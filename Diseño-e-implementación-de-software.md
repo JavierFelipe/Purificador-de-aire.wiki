@@ -15,6 +15,10 @@ Prueba en los dos sensores MQ-4 para verificar los valores que arrojaban al aire
 
 ![image](https://github.com/user-attachments/assets/2e751cbb-a36c-41f2-8e1b-af9c1c8b7de7)
 
+Prueba en la pantalla OLED:
+![image](https://github.com/user-attachments/assets/2ad9496f-a564-4859-bb8c-e5c89ee03c39)
+
+
 ## Diagramas o código explicado sobre el cómo interactúa con otras interfaces
 
 ## Otros códigos y plataformas usadas 
