@@ -3,7 +3,8 @@
 ## Diseño de PCB en KiCad
 
 ### Diseño esquemático del circuito en PDF y en PNG
-[Esquemático en PDF](file:///C:/Users/rodig/OneDrive/Documents/Esquema%20final.pdf)
+
+file:///C:/Users/rodig/OneDrive/Documents/Esquema%20final.pdf
 
 ### Diseño del PCB layout
 
