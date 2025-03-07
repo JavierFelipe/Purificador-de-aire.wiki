@@ -14,7 +14,7 @@ Purificar el aire doméstico de CO, CO2 y gas natural para prevenir enfermedades
 3. Informar a las personas, por medio de luces LED y un Buzzer, sobre la presencia de CO, CO2 o gas natural en la casa, dependiendo de la cantidad de los gases.
 
 ## Alcance
-
+Se planea que nuestro dispositivo impacte en gran medida en la salud de las personas que permanecen mucho tiempo dentro de sus hogares, o personas vulnerables, pues ayuda a evitar que las personas adquieran enfermedades de índole respiratoria, además de alertarles si hay una gran cantidad de gas nocivo para su salud por medio de un buzzer y unas luces LED.
 ## Cronograma
 El cronograma se puede visualizar en el siguiente link:
 [Cronograma de actividades](https://docs.google.com/spreadsheets/d/1C0vStPFtr7cZD91YwxLo0b1efqoGuh4thxU-QQ1NROI/edit?usp=sharing)
