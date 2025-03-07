@@ -6,7 +6,8 @@ La salud respiratoria de los habitantes de la ciudad de Bogotá se ha visto afec
 
 
 ## Objetivos
-### Objetivo General: Purificar el aire doméstico de CO, CO2 y gas natural para prevenir enfermedades de tipo respiratorio y/o cardíaco en las personas.
+### Objetivo General: 
+Purificar el aire doméstico de CO, CO2 y gas natural para prevenir enfermedades de tipo respiratorio y/o cardíaco en las personas.
 ### Objetivos Específicos: 
 1. Crear un dispositivo con fundamentos en electrónica y la contaminación atmosférica que permita descontaminar el aire.
 2. Realizar mediciones aproximadas de las cantidades de los gases retirados del aire doméstico.
