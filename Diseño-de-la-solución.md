@@ -4,7 +4,7 @@
 
 ## Diagrama tecnológico
 
-![Diagrama tecnológico Proyecto](https://github.com/user-attachments/assets/117b6376-d95f-4e84-a2b4-ddf204cffd2c)
+![Diagrama tecnológico nuevo](https://github.com/user-attachments/assets/6ccfbbb2-9d1c-432f-9f60-854d09c8c864)
 
 ## Diagrama de flujo general del proyecto
 
