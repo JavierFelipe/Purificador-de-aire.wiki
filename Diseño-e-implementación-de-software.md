@@ -1,7 +1,7 @@
 ## Diagrama de flujo sobre las diferentes tareas que realiza el proyecto
 
 ## Código sobre las diferentes pruebas unitarias de sensores y actuadores
-`#Sensores MQ-135
+#Sensores MQ-135
 from machine import Pin, ADC
 import utime
 from time import sleep
