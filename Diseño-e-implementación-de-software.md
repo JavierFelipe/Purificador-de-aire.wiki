@@ -4,6 +4,9 @@
 Prueba en los dos sensores MQ-135 para verificar los valores que arrojaban al aire limpio:
 ![image](https://github.com/user-attachments/assets/8bc313a0-7a88-4b2a-aa90-0700b18c8c33)
 
+![image](https://github.com/user-attachments/assets/3cecc57d-d953-4389-8748-28735b4b207a)
+
+![image](https://github.com/user-attachments/assets/09b46cbe-c4eb-490a-a952-2814c89d545f)
 
 Prueba en los dos sensores MQ-4 para verificar los valores que arrojaban al aire limpio:
 ![image](https://github.com/user-attachments/assets/4090f2bd-0823-4384-8bea-19c98c3678f1)
