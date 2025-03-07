@@ -5,7 +5,7 @@
 
 ### Diseño esquemático del circuito en PDF y en PNG
 
-
+file:///C:/Users/rodig/OneDrive/Documents/Esquema%20final.pdf
 
 ### Diseño del PCB layout
 
