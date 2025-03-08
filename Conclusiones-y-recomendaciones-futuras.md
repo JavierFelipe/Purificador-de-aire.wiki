@@ -1,4 +1,9 @@
 ## Conclusiones
+* Trabajar en equipo es bastante complicado, se requiere saber como tratar a las demas personas, además de perder los miedos a la hora de hablar o aportar ideas.
+* Descubrimos que para trabajar con fluidos y lograr la maxima eficiencia se necesita tener un lugar sellado.
+* Antes de conectar cualquier componente se debe revisar la datasheet de este para conocer su funcionamiento y conexiones.
+* Los sensores si se encargaron de monitorear los distintos gases que se esperaban.
+
 
 ## Recomendaciones para trabajos futuros
 Planificación y Comunicación: Es fundamental mejorar la comunicación interna y con los proveedores para evitar malentendidos y retrasos.
