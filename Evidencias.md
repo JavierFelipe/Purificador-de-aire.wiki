@@ -28,7 +28,7 @@ https://drive.google.com/file/d/1CKkToa85uP5yJ91_JLXqYQ7v5UQqkZRX/view?usp=shari
 
 ![image](https://github.com/user-attachments/assets/463b68db-ff39-4773-a41e-3cf96b4e681e)
 
-**Finalmente se desarrolla la placa de los ventiladores ocn el circuito de potencia**
+**Finalmente se desarrolla la placa de los ventiladores junto con el circuito de potencia**
 
 ![IMG-20250307-WA0014 1](https://github.com/user-attachments/assets/72f75dca-68c8-42f6-84ed-f45ea477a6e6)
 
